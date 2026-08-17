@@ -13,9 +13,9 @@
 
 ## About Me
 
-Business strategy professional with experience spanning healthcare operations, financial management, real estate, and analytics. My work and academic experience have centered on solving complex business problems, improving processes, evaluating performance, and translating data into actionable recommendations.
+Business strategy professional with experience spanning complex operations, financial management, client advisory, and analytics. My work and academic experience have centered on solving complex business problems, improving processes, evaluating performance, and translating insights into actionable recommendations.
 
-This portfolio highlights selected projects that demonstrate how I use **analytics, technology, and structured problem-solving to support strategic decision-making and business performance.**
+This GitHub highlights selected projects that demonstrate how I use structured problem-solving, analytics, and technology to support business transformation, strategic decision-making, and organizational performance.
 
 ---
 
@@ -45,6 +45,19 @@ Data Analysis • Predictive Modeling • Business Intelligence • Data Visuali
 ---
 
 ## Selected Strategy & Analytics Projects
+
+### Operating Model Transformation
+
+**Business Transformation · Operating Model Strategy · Organizational Effectiveness**
+
+Developed an independent consulting case examining how a global technology company can evolve its operating model to sustain efficiency while supporting scalable, profitable growth. Evaluated business performance, organizational growth, governance, and service delivery to develop strategic recommendations and a phased transformation roadmap.
+
+<a href="https://github.com/emilymcmahon210/operating-model-transformation">
+  <img src="https://img.shields.io/badge/VIEW_CASE_STUDY-000000?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+---
+
 
 ### AI-Powered Customer Support
 
