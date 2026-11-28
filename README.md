@@ -49,8 +49,6 @@ Data Analysis • Econometrics • Statistical Modeling • Predictive Modeling 
 ## Selected Strategy & Analytics Projects
 
 
-## Selected Strategy & Analytics Projects
-
 ### Okta Operating Model Transformation
 
 **Business Transformation · Operating Model Design · Strategy**
