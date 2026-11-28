@@ -113,8 +113,6 @@ A collection of applied analytics projects focused on evaluating business proble
 
 ## Experience & Perspective
 
-## Experience & Perspective
-
 My career has taken me through several different industries, roles, and parts of the world, each shaping the way I approach problems and work with others.
 
 I've always been curious about why things work the way they do, where they fall short, and how they could be done better. That curiosity is ultimately what drew me to strategy, business transformation, and analytics.
