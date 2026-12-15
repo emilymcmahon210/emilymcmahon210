@@ -3,8 +3,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=38&duration=800&pause=15000&color=000000&center=true&vCenter=true&width=700&height=50&lines=EMILY+MCMAHON" alt="Emily McMahon"/>
 
 <p>
-  <strong>Strategy • Business Transformation • Analytics</strong><br>
-  U.S. Air Force Veteran &nbsp;|&nbsp; MBA &nbsp;|&nbsp; M.S. Business Analytics Candidate
+  <strong>Strategy • Analytics • Execution </strong><br>
+  U.S. Air Force Veteran &nbsp;|&nbsp; MBA &nbsp;|&nbsp; M.S. Business Analytics 
 </p>
 
 </div>
@@ -13,9 +13,9 @@
 
 ## About Me
 
-Business strategy professional with experience spanning complex operations, financial management, client advisory, and analytics. My work and academic experience have centered on solving complex business problems, improving processes, evaluating performance, and translating insights into actionable recommendations.
+Business strategy professional with experience spanning complex operations, financial management, client advisory, and analytics. My work focuses on understanding complex business problems, evaluating opportunities, identifying risks, and developing solutions that improve organizational performance. I bring together strategic thinking, analytical capabilities, and technology to bridge the gap between strategy and execution.
 
-This GitHub highlights selected projects that demonstrate how I use structured problem-solving, analytics, and technology to support business transformation, strategic decision-making, and organizational performance.
+This GitHub features a collection of applied business, analytical, and research projects that demonstrate my ability to combine strategic thinking, quantitative analysis, and technical capabilities across a range of business and real-world challenges.
 
 ---
 
@@ -28,7 +28,7 @@ Business Strategy • Business Transformation • Operating Model Design • Bus
 
 ### ANALYTICS & TECHNOLOGY
 
-Data Analysis • Econometrics • Statistical Modeling • Predictive Modeling • Business Intelligence • Data Visualization • Machine Learning • Forecasting
+Data Analysis • Business Intelligence • Statistical Analysis • Predictive Modeling • Forecasting • Data Visualization • Python • SQL • Power BI • Tableau
 
 ---
 
@@ -113,11 +113,14 @@ A collection of applied analytics projects focused on evaluating business proble
 
 ## Experience & Perspective
 
-My career has taken me through several different industries, roles, and parts of the world, each shaping the way I approach problems and work with others.
+## Experience & Perspective
 
-I've always been curious about why things work the way they do, where they fall short, and how they could be done better. That curiosity is ultimately what drew me to strategy, business transformation, and analytics.
+My career has taken me across industries, roles, and parts of the world, shaping how I think, 
+approach problems, and work with others.
 
-I enjoy taking on complex problems, asking questions, challenging assumptions, and figuring out how to turn ideas into something practical. What I find most rewarding is doing work that serves a greater purpose and leaves things better than I found them.
+I've always been curious about why things work the way they do, where they fall short, and how they could be done better. 
+That curiosity drives my interest in strategy and analytics. I enjoy challenging assumptions, connecting ideas, and 
+developing practical solutions. Ultimately, I want to do meaningful work and leave things better than I found them.
 
 <div align="center">
 
