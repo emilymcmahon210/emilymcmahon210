@@ -113,7 +113,6 @@ A collection of applied analytics projects focused on evaluating business proble
 
 ## Experience & Perspective
 
-## Experience & Perspective
 
 My career has taken me across industries, roles, and parts of the world, shaping how I think, 
 approach problems, and work with others.
