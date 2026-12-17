@@ -48,17 +48,6 @@ Data Analysis • Business Intelligence • Statistical Analysis • Predictive 
 
 ## Selected Strategy & Analytics Projects
 
-
-### Okta Operating Model Transformation
-
-**Business Transformation · Operating Model Design · Strategy**
-
-Developed an independent consulting case examining how Okta can preserve operating leverage while scaling a more global, specialized, and partner-enabled organization. Designed a target operating model, transformation priorities, performance metrics, and a phased implementation roadmap.
-
-<a href="https://github.com/emilymcmahon210/operating-model-transformation">
-  <img src="https://img.shields.io/badge/VIEW_CASE_STUDY-000000?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
 ---
 
 ### From Adversity to Adulthood
